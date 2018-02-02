@@ -1,6 +1,21 @@
+* How do we handle security? Both at the API level and at the UI level? Proper user authentication - or open access or one central password? If proper - can/do we use ID CS? How do we secure APIs? Secret key style? 
+* => TBD
+
+***
+* For the demo, we need some 'robots' to generate load on our webshop. These robots should sign up customers, add customers to loyalty system, create orders, simulate payments, perform product searches, create shippings, update shipping status, simulate payments. Can we think of a generic way to implements these 'robots'?
+* => TBD
+
+***
+* Would it be nice to introduce a Notification Microservice - that will be able to send notifications to customers. This allows us to send for example order & shipping status updates, request payment, inform about discounts, .. Notifications can be sent over various channels, such as: in-portal, email, SMS, chat (Slack, Facebook Messenger, ..); which channel(s) to use depends on customer preferences
+* => TBD
+
+***
+* Do we want a wishlist capability? If so, would it be part of customer ms or do we consider it a special type of order?
+* => TBD
+
+***
 * Should all our microservices be in one shared GitHub repository – or should we have a GitHub repo per microservice? If the latter, can we still tie things together from a central, coordinating repo?
 * => We will work with a repository per microservice
-
 ***
 
 * Do we want to also use Slack – set up WebHooks and do team communication?
