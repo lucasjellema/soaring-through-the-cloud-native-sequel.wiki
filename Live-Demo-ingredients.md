@@ -2,4 +2,6 @@ Here are some of the things we could | should show during the Live Demo in Budap
 
 * Show independence of microservices by demonstrating the remaining functionality if one or two microservices are down (for example: kill Logistics, what is still working okay (also in Webshop Portal); or: kill Products- what can still be done?
 * Show the implementation of a functional change: from development and Git Commit/Push to automatic build , test and release of updated container(s) and the live roll out of the new version (no downtime, gradual uptake by new web-sessions)
-* Show monitoring the live traffic through the microservices eco system - including bottleneck analysis and resolution by scaling up a specific microservice
+* Discuss workflow coordination - and demonstrate (business activity) monitoring of workflows, show a change in the workflow definition
+* Show (technical) monitoring the live traffic through the microservices eco system - including bottleneck analysis and resolution by scaling up a specific microservice
+* Show the breakup of a microservice into multiple MS - for example split Logistics in Shipping and Warehousing
