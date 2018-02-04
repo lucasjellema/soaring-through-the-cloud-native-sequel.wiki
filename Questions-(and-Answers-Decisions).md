@@ -1,3 +1,7 @@
+* In our demo, we probably want to speed up time. Typically, delivery is measured in days - but in our demo (and tests) we would prefer minutes. What would be a good way to shift between the real world of production (natural flow of time, delivery in days) and the world of test/demo with flow of time sped up of 100-500 times (days become minutes; note: 1440 minutes/day)
+* => TBD
+
+***
 * How do we handle security? Both at the API level and at the UI level? Proper user authentication - or open access or one central password? If proper - can/do we use ID CS? How do we secure APIs? Secret key style? 
 * => TBD
 
